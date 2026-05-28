@@ -1,0 +1,10 @@
+requests==2.31.0
+beautifulsoup4==4.12.3
+googlemaps==4.10.0
+sentence-transformers==2.2.2
+chromadb==0.4.22
+pandas==2.1.4
+python-dotenv==1.0.0
+tqdm==4.66.1
+tenacity==8.2.3
+huggingface_hub==0.16.4

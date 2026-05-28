@@ -1,0 +1,144 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+env/
+ENV/
+myenv/
+.venv/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Database Files
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Data Files
+# =========================
+data/raw/
+data/processed/
+data/chroma_embeddings/
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/chroma_embeddings/.gitkeep
+
+# =========================
+# Cache / Temporary Files
+# =========================
+.cache/
+.pytest_cache/
+.mypy_cache/
+coverage/
+htmlcov/
+.tox/
+.nox/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints
+
+# =========================
+# ChromaDB / Vector DB
+# =========================
+chroma/
+chromadb/
+*.parquet
+
+# =========================
+# Scraper Outputs
+# =========================
+scraped_data/
+exports/
+tmp/
+temp/
+
+# =========================
+# OS Generated Files
+# =========================
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Test / Coverage
+# =========================
+.coverage
+coverage.xml
+nosetests.xml
+pytestdebug.log
+
+# =========================
+# Secrets / API Keys
+# =========================
+secrets.json
+credentials.json
+service-account.json
+
+# =========================
+# Misc
+# =========================
+*.bak
+*.tmp
+*.temp
+
+# =========================
+# Company
+# =========================
+.agent/
+.slingshot/
+
+# =========================
+# Chats
+# =========================
+Chat_1.md
+config/imp_chat.md
+config/sqlite.md
